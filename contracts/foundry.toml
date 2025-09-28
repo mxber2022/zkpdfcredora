@@ -1,0 +1,18 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+fs_permissions = [{ access = "read-write", path = "./" }]
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
+
+[rpc_endpoints]
+horizon_testnet = "https://horizen-rpc-testnet.appchain.base.org"
+sepolia = "https://ethereum-sepolia.publicnode.com"
+celo_sepolia = "https://11142220.rpc.thirdweb.com"
+arbitrum_sepolia = "https://sepolia-rollup.arbitrum.io/rpc"
+kadena_testnet = "https://evm-testnet.chainweb.com/chainweb/0.0/evm-testnet/chain/20/evm/rpc"
+
+# [etherscan]
+# horizon_testnet = { key = "${HORIZON_ETHERSCAN_API_KEY}", url = "https://horizen-explorer-testnet.appchain.base.org/api" }
+# sepolia = { key = "${SEPOLIA_ETHERSCAN_API_KEY}", url = "https://api-sepolia.etherscan.io/api" }

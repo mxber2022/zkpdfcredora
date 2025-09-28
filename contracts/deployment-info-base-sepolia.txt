@@ -1,0 +1,21 @@
+=== Base Sepolia Deployment Complete ===
+Network: Base Sepolia
+Chain ID: 84532
+RPC: https://sepolia.base.org
+Explorer: https://sepolia.basescan.org
+Deployer: 0xf282FCCc0608147aB493e6a081d354646614b4F1
+SalaryVerifier: 0x8fd308C3F8596b5d4b563dc530DD84eBE69da656
+SP1 Verifier Gateway: 0xf282FCCc0608147aB493e6a081d354646614b4F1
+Salary Program VKey: 0x002e215f1951759e1af40cb26d038888636ec593419636bc39c747ec6e004e08
+
+=== Contract Functions ===
+verifySalaryProof(bytes publicValues, bytes proof) - Verify a salary proof
+verifyAndStoreSalary(bytes publicValues, bytes proof) - Verify and store proof
+isDocumentVerified(bytes32 commitment) - Check if document is verified
+isPublicKeyVerified(bytes32 publicKeyHash) - Check if public key is verified
+
+=== Testing Instructions ===
+1. Get testnet ETH from: https://bridge.base.org/deposit
+2. Generate a salary proof using the script
+3. Call verifyAndStoreSalary with the proof
+4. Check verification status with isDocumentVerified

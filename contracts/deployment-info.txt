@@ -1,0 +1,21 @@
+=== Horizon Testnet Deployment Complete ===
+Network: Horizon Testnet
+Chain ID: 845320009
+RPC: https://horizen-rpc-testnet.appchain.base.org
+Explorer: https://horizen-explorer-testnet.appchain.base.org
+Deployer: 0xf282FCCc0608147aB493e6a081d354646614b4F1
+SalaryVerifier: 0xEcAe9d43d49d02D1ED926A7Dce25e85a9B047a43
+Salary Program VKey: 0x002e215f1951759e1af40cb26d038888636ec593419636bc39c747ec6e004e08
+Placeholder Verifier: 0x1234567890123456789012345678901234567890
+
+=== Contract Functions ===
+verifySalaryProof(bytes publicValues, bytes proof) - Verify a salary proof
+verifyAndStoreSalary(bytes publicValues, bytes proof) - Verify and store proof
+isDocumentVerified(bytes32 commitment) - Check if document is verified
+isPublicKeyVerified(bytes32 publicKeyHash) - Check if public key is verified
+
+=== Next Steps ===
+1. Get testnet ETH from faucet
+2. Update verifier address when SP1 verifier is available
+3. Test with real salary proofs
+4. Integrate with frontend application

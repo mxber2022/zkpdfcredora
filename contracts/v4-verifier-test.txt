@@ -1,0 +1,10 @@
+=== V4 Verifier Test Complete ===
+Network: Ethereum Sepolia
+V4 Verifier: 0xa27A057CAb1a4798c6242F6eE5b2416B7Cd45E5D
+SalaryVerifier: 0xA0F8E21B7DeafB489563B5428e42d26745c9EA52
+Program VKey: 0x002e215f1951759e1af40cb26d038888636ec593419636bc39c747ec6e004e08
+
+=== Next Steps ===
+1. Test proof verification with V4 verifier
+2. If V4 works, the issue is V5 activation
+3. If V4 fails, try V3 or V2 verifiers

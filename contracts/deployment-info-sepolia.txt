@@ -1,0 +1,27 @@
+=== Ethereum Sepolia Deployment Complete ===
+Network: Ethereum Sepolia
+Chain ID: 11155111
+RPC: https://rpc.sepolia.org
+Explorer: https://sepolia.etherscan.io
+Deployer: 0xf282FCCc0608147aB493e6a081d354646614b4F1
+SalaryVerifier: 0xEcAe9d43d49d02D1ED926A7Dce25e85a9B047a43
+SP1 Verifier Gateway: 0x397A5f7f3dBd538f23DE225B51f532c34448dA9B
+Salary Program VKey: 0x002e215f1951759e1af40cb26d038888636ec593419636bc39c747ec6e004e08
+
+=== Contract Functions ===
+verifySalaryProof(bytes publicValues, bytes proof) - Verify a salary proof
+verifyAndStoreSalary(bytes publicValues, bytes proof) - Verify and store proof
+isDocumentVerified(bytes32 commitment) - Check if document is verified
+isPublicKeyVerified(bytes32 publicKeyHash) - Check if public key is verified
+
+=== Testing Instructions ===
+1. Get testnet ETH from: https://sepoliafaucet.com/
+2. Generate a salary proof using the script
+3. Call verifyAndStoreSalary with the proof
+4. Check verification status with isDocumentVerified
+
+=== Example Usage ===
+// Generate proof first:
+cd script && cargo run --release -- --prove --pdf-path ../samples/salary.pdf
+
+// Then verify on-chain using the deployed contract
